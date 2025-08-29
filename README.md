@@ -1,4 +1,4 @@
-# Site acessivel sobre Tropicalia 
+# Site acessivel sobre Luan Santana  
 # Sobre
 Refatoração de um site implementando recursos de acessibilidade no html, css e js 
 ##recursos de acessibilidade
